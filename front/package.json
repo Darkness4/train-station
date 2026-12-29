@@ -29,7 +29,7 @@
 		"@sveltejs/vite-plugin-svelte": "7.3.1",
 		"@tailwindcss/vite": "4.3.5",
 		"@types/jsonwebtoken": "9.0.10",
-		"@types/node": "25.9.9",
+		"@types/node": "25.9.13",
 		"@vitest/browser-playwright": "4.1.12",
 		"arctic": "3.7.0",
 		"depcheck": "1.4.7",
